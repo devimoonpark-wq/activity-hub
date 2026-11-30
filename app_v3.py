@@ -1,6 +1,7 @@
 
 import streamlit as st
 from database import initialize_database
+from modules import universities
 
 st.set_page_config(
     page_title="Activity Hub V3",
@@ -88,21 +89,7 @@ elif page == "Goals & KPI":
 
 # University Partnership
 elif page == "University Partnership":
-    st.title("University Partnership")
-    st.caption("University relationships and collaboration history")
-
-    tab1, tab2, tab3 = st.tabs(
-        ["Universities", "Collaborations", "Follow-ups"]
-    )
-
-    with tab1:
-        st.info("University directory")
-
-    with tab2:
-        st.info("Collaboration records")
-
-    with tab3:
-        st.info("Upcoming follow-ups")
+    universities.render(year)
 
 # Belajar Digital
 elif page == "Belajar Digital":
