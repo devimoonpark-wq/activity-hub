@@ -10,3 +10,16 @@ __pycache__/
 # Local application files
 .streamlit/secrets.toml
 .env
+# SQLite database files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Database practice script
+database_practice.py
+
+# Local application data
+data/
